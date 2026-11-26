@@ -3,8 +3,8 @@ name: businessdna-tone-of-voice
 description: >
   Bouwt het Tone of Voice-document op de Business DNA-pagina in Notion. In Business DNA maakt
   hij het algemene document, zonder kanaalvraag. Een kanaaldocument (salespagina's, social
-  content, e-mails en DM's) maakt hij alleen als je daarom vraagt, zoals vanuit Claude
-  Content Studio voor social content. Vraagt daarna om voorbeelden en templates.
+  content, e-mails en DM's) maakt hij alleen als je daarom vraagt. Vraagt daarna om
+  voorbeelden en templates.
   Levert het basisdocument in vijf vaste secties (toonprofiel op vier schalen, woordenschat,
   zinsbouw en ritme, aanspreekvorm en energie, wel-zo/niet-zo voorbeelden) en per gekozen
   kanaal een apart document waarin de vaste opbouwpatronen worden uitgetekend. Analyseert
